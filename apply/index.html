@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply — Merchants &amp; Swarm Bosses | Perfect Tenant Innovation</title>
+  <meta name="description" content="Create your Perfect Tenant Innovation account and apply to sell in PTI Shopping Universe or run campaigns as a Swarm Boss.">
+  <link rel="canonical" href="https://www.perfecttenantinnovation.com/apply/">
+  <meta name="robots" content="noindex">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8EF20FCMTK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8EF20FCMTK');</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main.css">
+  <style>
+    .skip-link{position:absolute;top:-48px;left:0;background:#268CA6;color:#FFFFFF;padding:10px 20px;border-radius:0 0 8px 0;font-weight:700;text-decoration:none;z-index:9999;transition:top .2s;font-size:.9rem}
+    .skip-link:focus{top:0;outline:3px solid #F29940;outline-offset:2px}
+    .apply-wrap{max-width:640px;margin:0 auto}
+    .role-toggle{display:flex;gap:10px;margin:18px 0 6px;flex-wrap:wrap}
+    .role-toggle label{flex:1 1 200px;display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border:1px solid rgba(38,140,166,.25);border-radius:12px;cursor:pointer;background:rgba(255,255,255,.03)}
+    .role-toggle input{margin-top:4px}
+    .role-toggle strong{display:block;font-family:var(--font-d)}
+    .role-toggle span{color:var(--ghost);font-size:.86rem;font-weight:300}
+    .waitlist-form label.field{display:block;font-size:.72rem;font-weight:600;color:#8AA5B5;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+    .waitlist-form .form-field{margin-bottom:12px}
+    .waitlist-form textarea{width:100%;min-height:96px;resize:vertical}
+    .fieldset-title{font-family:var(--font-d);font-weight:800;margin:22px 0 10px}
+    .form-error{display:none;color:#F87171;margin:8px 0 0;font-weight:500}
+    .form-note{color:var(--ghost);font-size:.85rem;font-weight:300;margin-top:6px}
+    .apply-success{display:none;background:rgba(38,140,166,.1);border:1px solid rgba(38,140,166,.3);border-radius:14px;padding:22px}
+    .apply-success h2{font-family:var(--font-d);margin-bottom:8px}
+  </style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo">Perfect<span>Tenant</span></a>
+    <ul class="nav-links">
+      <li><a href="/merchants/">Merchants</a></li>
+      <li><a href="/swarm-boss/">Swarm Boss</a></li>
+      <li><a href="/join/">Ecosystem</a></li>
+      <li><a href="/support/">Support</a></li>
+    </ul>
+  </nav>
+
+  <main class="page" id="main-content">
+    <div class="container apply-wrap">
+      <p class="section-label">Merchants &amp; Swarm Bosses</p>
+      <h1 class="section-title" style="font-size:clamp(1.6rem,4vw,2.4rem)">Create your account and apply</h1>
+      <p class="section-body">Set up your login here, tell us about your business, and our team reviews it within 1–2 business days. Use the same email and password to sign in to the app.</p>
+
+      <form class="waitlist-form" id="roleApplyForm" novalidate>
+        <fieldset class="role-toggle" aria-label="What are you applying for?">
+          <label><input type="radio" name="requestedRole" value="merchant" checked> <div><strong>Merchant</strong><span>Sell products in PTI Shopping Universe.</span></div></label>
+          <label><input type="radio" name="requestedRole" value="swarm_boss"> <div><strong>Swarm Boss</strong><span>Run promotion campaigns with PTI creators.</span></div></label>
+        </fieldset>
+
+        <p class="fieldset-title">Your login</p>
+        <div class="form-field"><label class="field" for="a-email">Email</label><input type="email" id="a-email" name="email" autocomplete="email" required></div>
+        <div class="form-field"><label class="field" for="a-password">Password</label><input type="password" id="a-password" name="password" autocomplete="new-password" minlength="8" required>
+          <p class="form-note">At least 8 characters. Already have a PTI login with this email? Enter that password and we'll add your application to it.</p></div>
+
+        <p class="fieldset-title">About you</p>
+        <div class="form-row">
+          <div class="form-field"><label class="field" for="a-fname">First name</label><input type="text" id="a-fname" name="firstName" autocomplete="given-name" maxlength="60" required></div>
+          <div class="form-field"><label class="field" for="a-lname">Last name</label><input type="text" id="a-lname" name="lastName" autocomplete="family-name" maxlength="60" required></div>
+        </div>
+        <div class="form-field"><label class="field" for="a-phone">Phone <span style="font-weight:400;text-transform:none">(optional)</span></label><input type="tel" id="a-phone" name="phone" autocomplete="tel"></div>
+        <div class="form-field"><label class="field" for="a-business" id="a-business-label">Shop or brand name</label><input type="text" id="a-business" name="businessName" autocomplete="organization" maxlength="100" required></div>
+        <div class="form-field"><label class="field" for="a-desc" id="a-desc-label">What you sell</label><textarea id="a-desc" name="description" maxlength="1000" required></textarea></div>
+        <div class="form-field"><label class="field" for="a-site">Website or store link <span style="font-weight:400;text-transform:none">(optional)</span></label><input type="url" id="a-site" name="website" autocomplete="url" placeholder="https://"></div>
+
+        <button type="submit" class="btn-primary" style="width:100%;margin-top:8px">Create account &amp; apply</button>
+        <p class="form-error" id="a-error" role="alert" aria-live="assertive"></p>
+        <p class="form-disclaimer">By applying you agree to the <a href="/legal/terms-of-service/">Terms</a> and <a href="/legal/privacy-policy/">Privacy Policy</a>.</p>
+      </form>
+
+      <div class="apply-success" id="applySuccess" role="status" aria-live="polite">
+        <h2>Application received</h2>
+        <p class="section-body" style="margin:0">Thanks — our team reviews applications within 1–2 business days. We sent a verification link to <strong id="applySuccessEmail"></strong>; please confirm your email. Then download the app and sign in with the same email and password to check your status.</p>
+        <p style="margin-top:14px"><a class="btn-primary" href="/download/">Get the app</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-logo">Perfect<span>Tenant</span> Innovation</div>
+    <ul class="footer-links">
+      <li><a href="/merchants/">Merchants</a></li>
+      <li><a href="/swarm-boss/">Swarm Boss</a></li>
+      <li><a href="/support/">Support</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 Perfect Tenant Innovation. All rights reserved.</div>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-check-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-functions-compat.js"></script>
+  <script src="/scripts/role-apply.js"></script>
+</body>
+</html>
