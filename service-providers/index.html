@@ -215,9 +215,9 @@
           to_email: email,
           to_name: firstName + ' ' + lastName,
           first_name: firstName,
-          email_subject: "Verified jobs are coming to you.",
-          email_headline: "Verified jobs are coming to you.",
-          email_body: "Hi " + firstName + ", you're in the Perfect Tenant Innovation verified service provider network. No cold calls. No chasing. The work finds you.\n\n1️⃣ Tenant submits a maintenance request\n2️⃣ AI dispatches the job to verified providers in your area\n3️⃣ You accept, complete, invoice through the platform\n4️⃣ Stripe pays you automatically"
+          email_subject: "We received your service provider application.",
+          email_headline: "We received your service provider application.",
+          email_body: "Hi " + firstName + ", we received your application to the Perfect Tenant Innovation service provider network. You are not verified yet. We'll email you about next steps as PTI prepares to launch.\n\nOnce PTI opens and you are verified, here is how it is designed to work:\n\n1️⃣ Tenant submits a maintenance request\n2️⃣ AI dispatches the job to verified providers in your area\n3️⃣ You accept, complete, invoice through the platform\n4️⃣ Stripe pays you automatically"
         }); }).catch(function(emailErr) {
           console.warn('Email send failed (non-critical):', emailErr);
         });
