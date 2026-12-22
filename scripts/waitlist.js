@@ -3,7 +3,7 @@
   'use strict';
   var db;
   try {
-    if (!firebase.apps.length) { firebase.initializeApp({apiKey:'AIzaSyBaOnRBpdRvU-6qvZJHiqfwTnWnxVt8nh8',authDomain:'perfect-tenant-app-bfaf7.firebaseapp.com',projectId:'perfect-tenant-app-bfaf7',storageBucket:'perfect-tenant-app-bfaf7.firebasestorage.app',messagingSenderId:'637835334506',appId:'1:637835334506:web:676b3a1802f32229c1cb13'});
+    if (!firebase.apps.length) { firebase.initializeApp({apiKey:'AIzaSyDW628obWTed2LvOIiNzPeXXL7-OksBR9A',authDomain:'perfect-tenant-app-bfaf7.firebaseapp.com',projectId:'perfect-tenant-app-bfaf7',storageBucket:'perfect-tenant-app-bfaf7.firebasestorage.app',messagingSenderId:'637835334506',appId:'1:637835334506:web:676b3a1802f32229c1cb13'});
     firebase.appCheck().activate(new firebase.appCheck.ReCaptchaEnterpriseProvider('6LfMfv4sAAAAAI1lKWCQFfxYjdoCQIhOmGQFCLnF'),true); }
     db = firebase.firestore();
   } catch (error) { /* The form stays usable and explains failure on submission. */ }

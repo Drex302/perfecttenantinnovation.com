@@ -19,7 +19,7 @@
   try {
     if (window.firebase && firebase.apps && !firebase.apps.length) {
       firebase.initializeApp({
-        apiKey: 'AIzaSyBaOnRBpdRvU-6qvZJHiqfwTnWnxVt8nh8',
+        apiKey: 'AIzaSyDW628obWTed2LvOIiNzPeXXL7-OksBR9A',
         authDomain: 'perfect-tenant-app-bfaf7.firebaseapp.com',
         projectId: 'perfect-tenant-app-bfaf7',
         storageBucket: 'perfect-tenant-app-bfaf7.firebasestorage.app',
