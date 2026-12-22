@@ -145,7 +145,7 @@
 
         <div class="form-success" id="merchantSuccess" role="alert" aria-live="assertive" style="display:none;">
           <h3>✓ Application received!</h3>
-          <p>We'll send merchant onboarding details within 48 hours. The audience is already here. The shelf space is yours if you move first.</p>
+          <p>We'll send merchant onboarding details within 48 hours. We're still in our pilot, so the Shopping Universe isn't open to shoppers yet. We'll email you before it opens.</p>
         </div>
       </section>
 
@@ -232,7 +232,7 @@
           first_name: firstName,
           email_subject: "You're early. Here's what that means.",
           email_headline: "You're early. Here's what that means.",
-          email_body: "Hi " + firstName + ", your merchant application for PTI Shopping Universe has been received. The shelf space is empty right now. That's the point.\n\n✅ Renters who already use PTI for their homes\n🛒 Shopify integration — your store connects directly\n⭐ Priority placement in curated categories\n🎁 PTI Points for shoppers and Swarm Boss campaigns open after our pilot. We will email you before they launch."
+          email_body: "Hi " + firstName + ", your merchant application for PTI Shopping Universe has been received. The shelf space is empty right now. That's the point.\n\nHere is what we plan to open after our pilot:\n🏠 A marketplace built for renters\n🛒 Shopify integration — your store connects directly\n⭐ Priority placement in curated categories\n🎁 PTI Points for shoppers and Swarm Boss campaigns\n\nWe will email you before they launch."
         }); }).catch(function(emailErr) {
           console.warn('Email send failed (non-critical):', emailErr);
         });
